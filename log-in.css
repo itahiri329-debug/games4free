@@ -1,0 +1,140 @@
+body{
+    margin: 0;
+    background-color: #305557;
+
+
+}
+@font-face {
+    font-family: nana;
+    src: url(Marujo.woff);
+}
+h2{
+    font-family: nana;
+    font-size: xx-large;
+}
+header{
+    background-color: #051925;
+    height: 100px;
+    position: fixed;
+    width: 100%;
+    margin-top: 0;
+    z-index: 2;
+    
+}
+#img1{
+    width: 90px;
+    margin-top: -30px;
+    margin-left: 20px;
+    
+}
+
+.container1{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+#bt1{
+    position: relative;
+    top: 40px;
+    right: 10px;
+    margin-right: 10px;
+    border: none;
+    padding: 5px 17px;
+    border-radius: 14px 7px ;
+    color: #582c13;
+    background-color: #d8ad7c;
+    font-size: medium;
+    text-decoration: none;
+    width: 20px;
+    transition: 0.5s;
+
+}
+#bt1:hover {
+    width: 150px;
+    cursor: pointer;
+    box-shadow: 0px 4px 14px#ff8c00;
+    color: #582c13;
+    
+}
+#iimg3{
+   z-index: 1;
+    margin-top: 110px;
+    animation-name: donut;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+   
+    
+}
+
+@keyframes donut{
+    0%,100%{
+        filter: drop-shadow(0px 0px 2px #c89559);
+    }
+    50%{
+        filter: drop-shadow(0px 0px 10px #c89559);
+    }
+}
+
+p{
+    text-align: center;
+
+    margin: auto;
+}
+
+h2{
+  color: #d8ad7c;
+  text-align: center;
+}
+
+fieldset{
+    background-color: #d8ad7c;
+    padding-top: 50px;
+    border:  rgb(216, 173, 124);
+    border-radius: 15px;
+    width: 70%;
+    margin: auto ;
+    
+}
+.nn{
+    padding: 6px 15px;
+    width: 60%;
+    border: #582c13 solid 1.5px;
+    border-radius:15px 7px ;
+    margin-left: 16%;
+}
+#condition{
+    margin-left: 18%;
+}
+#insc{
+    margin-top: 10px;
+    margin-right: 10px;
+    border: none;
+    padding: 5px 17px;
+    border-radius:  7px ;
+    color: #f8f7f6;
+    background-color: #051925;
+    font-size: medium;
+    margin-left: 40%;
+
+
+}
+footer{
+    background-color: #051925;
+    width: 100%;
+
+}
+h4{
+    color: rgb(216, 173, 124);
+}
+.face{
+    width: 5%;
+}
+#ft{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    background-color: #051925;
+    margin-top: 50px;
+}

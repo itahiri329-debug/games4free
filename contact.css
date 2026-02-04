@@ -1,0 +1,197 @@
+body {
+    background-color:  #051925;
+    color: #dfbf85;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #051725;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+    z-index: 1000;
+    font-family: marijo;
+    
+}
+
+.container1{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #051725;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+    z-index: 1000;
+    font-family: marijo;
+}
+
+.sta{
+    margin-top: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: #582C13;
+    font-size: x-large;
+    text-shadow: 2px 0px 1px #d8ad7c;
+    transition: 0.5s;
+}
+.container1 a{
+    animation-name: donut;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    
+}
+
+@keyframes donut{
+    0%,100%{
+        filter: drop-shadow(0px 0px 1px #c89559);
+    }
+    50%{
+        filter: drop-shadow(0px 0px 5px #c89559);
+    }
+}
+
+a:hover{
+    text-shadow: 0 0 15px #fac68b;
+}
+
+#logo{
+    height: 80px;
+    margin: 10px;
+    width: auto;
+}
+a:hover{
+    text-shadow: 2px 2px 15px #fac68b;
+    color: #4a2510;
+}
+.sta{
+    margin-top: 30px;
+}
+
+.contact-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+h1 span {
+    color: #d8ad7c;
+    display: block;
+    font-size: 1.2em;
+}
+
+
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+
+.contact-form-section {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #494848;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    transition: box-shadow 0.3s ease;
+}
+
+.contact-form-section:hover {
+    box-shadow: 0 0 25px #569ea4;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #d8ad7c;
+    font-size: 0.9em;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    border: 1px solid #6c452e;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #569ea4;
+}
+
+
+.btn-play {
+    background-color: #dfbf85;
+    color: #000;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+   
+}
+
+.btn-play:hover {
+    background-color: #d8ad7c;
+    
+}
+#ft{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    background-color: #051925;
+    margin-top: 50px;
+}
+.face{
+    width: 5%;
+}
+#top{
+ position: relative;
+ top: 100px;
+}
+
+@media screen and (max-width:1200px){
+    .contact-container {
+    display: block;
+    
+   
+}
+   a{   
+    font-size: large;   
+}
+
+#logo{
+    height: 50px;
+}
+#top{
+ top: 0px;
+}
+a{
+    font-size: large;
+}
+
+#logo{
+    height: 50px;
+}
+}

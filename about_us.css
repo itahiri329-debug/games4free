@@ -1,0 +1,111 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    background: #040d14;
+    font-family: 'Courier New', Courier, monospace;
+    color: aliceblue;
+
+   }
+@font-face {
+    font-family: marijo;
+    src: url(Marujo.woff);
+}
+body{
+    margin: 0;
+}
+
+
+.container1{
+   position: fixed;
+    top: 0;
+    width: 100%;
+    background: #051725;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+    z-index: 1000;
+    font-family: marijo;
+}
+.sta{
+    margin-top: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: #582C13;
+    font-size: x-large;
+    text-shadow: 2px 0px 1px #d8ad7c;
+    transition: 0.5s;
+}
+a{
+    text-decoration: none;
+    color: #582C13;
+    font-size: x-large;
+    text-shadow: 2px 0px 1px #d8ad7c;
+    transition: 1.5s;
+}
+a{
+    animation-name: donut;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+    
+}
+
+@keyframes donut{
+    0%,100%{
+        filter: drop-shadow(0px 0px 1px #c89559);
+    }
+    50%{
+        filter: drop-shadow(0px 0px 5px #c89559);
+    }
+}
+.sta{
+    margin-top: 40px;
+    font-family: marijo;
+    
+}
+#logo{
+    height: 80px;
+    margin: 10px;
+    width: auto;
+}
+a:hover{
+    text-shadow: 2px 2px 15px #fac68b;
+    color: #4a2510;
+}
+.div1{
+    position: relative;
+    top: 100px;
+    font-family: marijo;
+    padding: 25px;
+}
+h1{
+    color: #569ea4;
+    text-shadow:2px 2px 2px aqua;
+    text-align: center;
+} 
+.pp{
+    color: #3c7277;
+    text-shadow:1px 0px 0px aqua;
+    text-align: center;
+
+} 
+h2{
+    color: #582c137a;
+    text-shadow: 2px 0px 1px #d8ad7c;
+    
+}  
+p,ul{
+    color:#a09e9e21 ;
+    text-shadow: #fbf9f9cc 1px 1px 1px;
+}
+.fin{
+     text-align: center;
+     color: #3c7277;
+     text-shadow:1px 0px 0px rgba(0, 255, 255, 0.619);
+}

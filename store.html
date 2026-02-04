@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>donate_std_store</title>
+    <link rel="stylesheet" href="store.css">
+    <link rel="icon" href="logo2.png">
+</head>
+<body>
+    <header>
+
+        <div class="hdp">
+            <div class="hd1"><a href="#org" class="ap">our games</a></div>
+            <div class="hd2"><div id="d2"><button onclick="menu.hidden^=1" id="bt1"><img src="days-gone-remastered-cover-xbq.webp" alt=""></button></div>
+                <ul id="menu" hidden>
+                <li><a href="" class="al">profile</a></li>
+                <li><a href="" class="al">librery</a></li>
+                <li><a href="" class="al">settings</a></li>
+              </ul>
+            </div>
+            <div class="hd1"><a href="home.html" >home</a></div>
+            <div class="hd2"></div>
+            <div class="hd1"><a href="#otg" class="ap">other games</a></div>
+            
+        </div>
+        
+    </header>
+      <audio id="player" src="terraria-music-alternate-day-1080-puber.io.mp3"  autoplay></audio>
+            <button id="toggleBtn">⏸</button>
+<script>
+  const audio = document.getElementById("player");
+  const btn = document.getElementById("toggleBtn");
+  btn.addEventListener("click", () => {
+    if (audio.paused) {
+      audio.play();
+      btn.textContent = "⏸";
+    }
+    else {
+      audio.pause();
+      btn.textContent ="▶";
+    }
+  });
+  audio.addEventListener("ended", () => {
+    btn.textContent ="⏸";
+  });
+</script>
+<div id="d3">
+  <hr>
+  <h1 id="org">Our games </h1>
+  <hr>
+  <div class="container1" >
+    <div class=" gm"  id="dv2">
+      <div class="games " ><img id="naimg" src="WhatsApp Image 2025-12-17 à 21.51.04_60c54701.jpg" alt=""><a href="">nadia</a></div>
+      <div class="games " ><img src="WhatsApp Image 2025-12-17 à 21.48.25_667dff35.jpg" alt="" > <a href="">naurora</a></div>
+    </div>
+    <a href=""> more games comming soon</a>
+  </div>
+    <hr>
+    <h1 id="otg">other games </h1>
+    <hr>
+     <div class="container1" id="dv1">
+    <div class="container2 tk " >
+      <div class="games tkch"><img src="elden-ring-nightreign-deluxe-edition-cover-fjn.webp" alt=""> <a href="">elden ring nightreign</a></div>
+      <div class="games tkch"><img src="ghost-of-tsushima-directors-cut-cover-xli.webp" alt=""> <a href="">ghost of tsushima</a></div>
+      <div class="games tkch"><img src="resident-evil-4-ultimate-hd-edition-cover-ujz.webp" alt=""> <a href="">resident evil 4</a></div>
+      <div class="games tkch"><img src="grand-theft-auto-v-cover-gr9.webp" alt=""> <a href="">gta v</a></div>
+    </div>
+    <div class="container2 tk">
+      <div class="games tkch"><img src="hollow-knight-cover-tmh.webp" alt=""><a href="">hollow knight</a></div>
+      <div class="games tkch"><img src="days-gone-remastered-cover-xbq.webp" alt=""><a href="">days gone</a></div>
+      <div class="games tkch"><img src="minecraft-cover-d8c.webp" alt=""><a href="">minecraft</a></div>
+      <div class="games tkch"><img src="1615882370-8461-jaquette-avant.webp" alt=""><a href="">it,takes two</a></div>
+    </div>
+  </div>
+  
+</div>
+ 
+</html>
